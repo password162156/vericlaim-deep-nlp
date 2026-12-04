@@ -1,0 +1,8 @@
+gradio
+transformers
+torch
+scikit-learn
+plotly
+pandas
+numpy
+pypdf
